@@ -1,0 +1,42 @@
+#EXTM3U
+#EXTINF: -1 group-title="30A TV", 30A TV Classic Movies
+https://30a-tv.com/feeds/720p/52.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Movie Channel 2
+https://30a-tv.com/feeds/720p/55.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Florida Travel TV
+https://30a-tv.com/feeds/720p/57.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Nautistyles Luxury Yachts
+https://30a-tv.com/feeds/720p/61.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV The First Timers
+https://30a-tv.com/feeds/720p/69.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Sci Fi & Spooky
+https://30a-tv.com/feeds/720p/65.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Ai Creator Movie Channel
+https://30a-tv.com/feeds/720p/70.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Ridiculous X TV
+https://30a-tv.com/feeds/720p/63.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Golf Kingdom with Rob Strano
+https://30a-tv.com/feeds/720p/53.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Sidewalks on 30ATV
+https://30a-tv.com/feeds/720p/30.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Georgia Hollywood Review Television
+https://30a-tv.com/feeds/720p/47.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Music Channel
+https://30a-tv.com/feeds/720p/6.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV Fishing Outdoors Channel Television
+https://30a-tv.com/feeds/720p/40.m3u8
+
+#EXTINF: -1 group-title="30A TV", 30A TV The Beach Real Estate Television Show
+https://30a-tv.com/feeds/720p/42.m3u8
